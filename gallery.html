@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Chef Paul Meals UG</title>
+    <meta name="description" content="Browse our gallery of catering events, cakes, decorations, and more from Chef Paul Meals UG in Uganda.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+    .image-placeholder img {
+        width: 100%;
+        height: 400px;
+        display: block;
+    }
+    .social-links a img {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #ffffff;
+      padding: 10px 20px;
+      border-radius: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      display: flex;
+      gap: 15px;
+      z-index: 999;
+    }
+
+    .social-bar img {
+      width: 28px;
+      height: 28px;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+</style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">
+                    <h2>Chef Paul Meals UG</h2>
+                </a>
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Gallery</h1>
+            <p>A visual journey through our catering events, cakes, and decorations</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="gallery-filters section-padding">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="catering">Catering</button>
+                <button class="filter-btn" data-filter="cakes">Cakes</button>
+                <button class="filter-btn" data-filter="decorations">Decorations</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery section-padding">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item" data-category="catering">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">                        
+                            <img src="images/graduation.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Wedding Catering</h3>
+                        <p>Elegant buffet setup for a traditional Ugandan wedding</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item" data-category="cakes">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                           <img src="images/IMG-20251018-WA0293.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Wedding Cake</h3>
+                        <p>Four-tier custom wedding cake with floral decorations</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item" data-category="decorations">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                           <img src="images/tablesetting.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Venue Decoration</h3>
+                        <p>Complete venue transformation for a birthday celebration</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                           <img src="images/IMG-20251018-WA0265.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Corporate Event</h3>
+                        <p>Catering for a corporate anniversary celebration</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item" data-category="catering">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                        <img src="images/IMG-20251018-WA0274.jpg">
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Graduation Party</h3>
+                        <p>Food station setup for a university graduation celebration</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item" data-category="cakes">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <img src="images/birthdaycake.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Birthday Cake</h3>
+                        <p>Custom-designed cake for a child's birthday party</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 7 -->
+                <div class="gallery-item" data-category="decorations">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                           <img src="images/venudecoretion.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Table Settings</h3>
+                        <p>Elegant table arrangements for a formal dinner</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 8 -->
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <img src="images/IMG-20251018-WA0267.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Outdoor Function</h3>
+                        <p>Catering setup for an outdoor family gathering</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 9 -->
+                <div class="gallery-item" data-category="cakes">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <img src="images/IMG-20251018-WA0261.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Pastry Selection</h3>
+                        <p>Assortment of freshly baked pastries and desserts</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close">&times;</span>
+            <div class="lightbox-image">
+                <div class="image-placeholder large">
+                </div>
+            </div>
+            <div class="lightbox-caption">
+                <h3>Image Title</h3>
+                <p>Image description goes here</p>
+            </div>
+            <button class="lightbox-prev">←</button>
+            <button class="lightbox-next">→</button>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta section-padding">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Inspired by Our Work?</h2>
+                <p>Let us create something beautiful for your next celebration. Contact us to discuss your event needs.</p>
+                <a href="contact.html" class="btn btn-primary">Start Planning</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Chef Paul Meals UG</h3>
+                    <p>Creating unforgettable culinary experiences for Uganda's celebrations since 2015.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/61568462535267" aria-label="Facebook">FB</a>
+                        <a href="https://www.instagram.com/chefpaulmeals?igsh=Z2Ixa21zeTk4Nmhv" aria-label="Instagram">IG</a>
+                        <a href="https://x.com/ChefUg99835" aria-label="Twitter">TW</a>
+
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Event Catering</a></li>
+                        <li><a href="services.html">Baking</a></li>
+                        <li><a href="services.html">Decorations</a></li>
+                        <li><a href="services.html">Cooking Lessons</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Martyrs Mall, Kira Road<br>Kyaliwajala, Uganda</p>
+                    <p>Phone: 0751216909 / 0790421069</p>
+                    <p>Email: info@chefpaulmealsug.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Chef Paul Meals UG. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
